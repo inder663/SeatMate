@@ -1,0 +1,762 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SeatMate – Terms of Use</title>
+    <style>
+        :root {
+            --bg-gradient-start: #0f172a;
+            --bg-gradient-end: #020617;
+            --card-bg: #0b1220;
+            --accent: #3b82f6;
+            --accent-soft: rgba(59, 130, 246, 0.18);
+            --text-main: #f9fafb;
+            --text-muted: #9ca3af;
+            --border-subtle: rgba(148, 163, 184, 0.35);
+            --danger: #f97373;
+            --font-sans: system-ui, -apple-system, BlinkMacSystemFont, "SF Pro Text",
+                "Segoe UI", sans-serif;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: var(--font-sans);
+            color: var(--text-main);
+            background: radial-gradient(circle at top, #1e293b 0, #020617 55%);
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .page-shell {
+            min-height: 100vh;
+            display: flex;
+            align-items: stretch;
+            justify-content: center;
+            padding: 32px 16px;
+        }
+
+        @media (min-width: 768px) {
+            .page-shell {
+                padding: 48px 24px;
+            }
+        }
+
+        .policy-card {
+            width: 100%;
+            max-width: 960px;
+            margin: auto;
+            background: radial-gradient(circle at top left, #1e293b 0, #020617 50%);
+            border-radius: 24px;
+            border: 1px solid rgba(148, 163, 184, 0.4);
+            box-shadow:
+                0 30px 80px rgba(15, 23, 42, 0.85),
+                0 0 0 1px rgba(15, 23, 42, 0.7);
+            overflow: hidden;
+            position: relative;
+        }
+
+        .policy-card::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background:
+                radial-gradient(circle at 0% 0%, rgba(59, 130, 246, 0.16), transparent 55%),
+                radial-gradient(circle at 100% 0%, rgba(59, 130, 246, 0.06), transparent 55%);
+            pointer-events: none;
+        }
+
+        .card-inner {
+            position: relative;
+            z-index: 1;
+        }
+
+        .policy-header {
+            padding: 28px 22px 16px;
+            border-bottom: 1px solid rgba(148, 163, 184, 0.35);
+            backdrop-filter: blur(18px);
+        }
+
+        @media (min-width: 768px) {
+            .policy-header {
+                padding: 32px 32px 18px;
+            }
+        }
+
+        .policy-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 4px 10px;
+            border-radius: 999px;
+            background: rgba(15, 23, 42, 0.85);
+            border: 1px solid rgba(148, 163, 184, 0.4);
+            color: var(--text-muted);
+            font-size: 11px;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+        }
+
+        .policy-badge-dot {
+            width: 6px;
+            height: 6px;
+            border-radius: 999px;
+            background: var(--accent);
+            box-shadow: 0 0 0 4px rgba(59, 130, 246, 0.3);
+        }
+
+        .policy-title-row {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: flex-end;
+            justify-content: space-between;
+            gap: 12px;
+            margin-top: 18px;
+        }
+
+        .policy-title-row h1 {
+            margin: 0;
+            font-size: 1.9rem;
+            letter-spacing: -0.03em;
+        }
+
+        @media (min-width: 768px) {
+            .policy-title-row h1 {
+                font-size: 2.1rem;
+            }
+        }
+
+        .policy-subtitle {
+            margin: 4px 0 0;
+            color: var(--text-muted);
+            font-size: 0.92rem;
+            max-width: 480px;
+        }
+
+        .meta {
+            text-align: right;
+            font-size: 0.8rem;
+            color: var(--text-muted);
+        }
+
+        .meta span {
+            display: block;
+        }
+
+        .pill-highlight {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 4px 10px;
+            border-radius: 999px;
+            background: rgba(15, 23, 42, 0.75);
+            color: var(--accent);
+            font-size: 0.78rem;
+            border: 1px solid rgba(37, 99, 235, 0.36);
+        }
+
+        .policy-content {
+            padding: 16px 22px 24px;
+        }
+
+        @media (min-width: 768px) {
+            .policy-content {
+                padding: 20px 32px 32px;
+            }
+        }
+
+        .two-column {
+            display: grid;
+            grid-template-columns: minmax(0, 2.1fr) minmax(0, 1.1fr);
+            gap: 24px;
+            margin-bottom: 26px;
+        }
+
+        @media (max-width: 799px) {
+            .two-column {
+                grid-template-columns: minmax(0, 1fr);
+            }
+        }
+
+        .intro {
+            font-size: 0.93rem;
+            color: var(--text-muted);
+            line-height: 1.7;
+        }
+
+        .quick-facts {
+            border-radius: 18px;
+            padding: 14px 16px 14px;
+            background:
+                linear-gradient(135deg, rgba(15, 23, 42, 0.9), rgba(15, 23, 42, 0.98));
+            border: 1px solid rgba(148, 163, 184, 0.5);
+        }
+
+        .quick-facts-title {
+            font-size: 0.8rem;
+            color: var(--text-muted);
+            text-transform: uppercase;
+            letter-spacing: 0.12em;
+            margin-bottom: 10px;
+        }
+
+        .quick-fact-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            gap: 12px;
+            font-size: 0.82rem;
+            padding: 6px 0;
+            border-top: 1px dashed rgba(148, 163, 184, 0.35);
+        }
+
+        .quick-fact-row:first-of-type {
+            border-top: none;
+        }
+
+        .quick-fact-label {
+            color: var(--text-muted);
+        }
+
+        .quick-fact-value {
+            color: var(--text-main);
+            font-weight: 500;
+            text-align: right;
+        }
+
+        section {
+            margin-top: 24px;
+            padding-top: 12px;
+            border-top: 1px solid rgba(148, 163, 184, 0.35);
+        }
+
+        section:first-of-type {
+            margin-top: 0;
+            border-top: none;
+            padding-top: 0;
+        }
+
+        section h2 {
+            margin: 0 0 10px;
+            font-size: 1.05rem;
+            letter-spacing: -0.01em;
+        }
+
+        section p {
+            margin: 4px 0 10px;
+            font-size: 0.9rem;
+            color: var(--text-muted);
+            line-height: 1.7;
+        }
+
+        ul, ol {
+            margin: 4px 0 10px 1.1rem;
+            padding: 0;
+            font-size: 0.9rem;
+            color: var(--text-muted);
+            line-height: 1.7;
+        }
+
+        li + li {
+            margin-top: 2px;
+        }
+
+        .callout {
+            margin-top: 12px;
+            padding: 10px 12px;
+            border-radius: 12px;
+            background: rgba(15, 23, 42, 0.9);
+            border: 1px solid rgba(148, 163, 184, 0.5);
+            font-size: 0.82rem;
+            color: var(--text-muted);
+        }
+
+        .callout strong {
+            color: var(--text-main);
+        }
+
+        .highlight-list li::marker {
+            color: var(--accent);
+        }
+
+        a {
+            color: var(--accent);
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        .footer {
+            margin-top: 20px;
+            padding-top: 14px;
+            border-top: 1px solid rgba(148, 163, 184, 0.35);
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 0.78rem;
+            color: var(--text-muted);
+        }
+
+        .footer span {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .footer-dot {
+            width: 3px;
+            height: 3px;
+            border-radius: 999px;
+            background: rgba(148, 163, 184, 0.7);
+        }
+
+        .contact-email {
+            font-weight: 500;
+            color: var(--accent);
+        }
+
+        @media (max-width: 480px) {
+            .policy-title-row {
+                align-items: flex-start;
+            }
+            .meta {
+                text-align: left;
+            }
+            .footer {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="page-shell">
+    <article class="policy-card">
+        <div class="card-inner">
+            <header class="policy-header">
+                <div class="policy-badge">
+                    <span class="policy-badge-dot"></span>
+                    <span>Terms of Use</span>
+                </div>
+
+                <div class="policy-title-row">
+                    <div>
+                        <h1>SeatMate Terms of Use</h1>
+                        <p class="policy-subtitle">
+                            The rules and conditions for using SeatMate to manage seat
+                            exchanges, PNR status and journey information on Indian Rail
+                            journeys.
+                        </p>
+                    </div>
+                    <div class="meta">
+                        <span>Last updated: <strong>17 February 2026</strong></span>
+                        <span class="pill-highlight">
+                            Published by devhook • Contact: devhookdeveloper@gmail.com
+                        </span>
+                    </div>
+                </div>
+            </header>
+
+            <div class="policy-content">
+                <div class="two-column">
+                    <section class="intro">
+                        <p>
+                            These Terms of Use (the “Terms”) govern your access to and use
+                            of the <strong>SeatMate</strong> mobile application and related
+                            services (collectively, the “App”). By installing, accessing or
+                            using the App, you agree to be bound by these Terms.
+                        </p>
+                        <p>
+                            If you do not agree with these Terms, you must not use the App.
+                            You should read these Terms together with our
+                            <a href="#">Privacy Policy</a>, which explains how we handle
+                            your personal data.
+                        </p>
+                    </section>
+
+                    <aside class="quick-facts">
+                        <div class="quick-facts-title">Summary</div>
+                        <div class="quick-fact-row">
+                            <span class="quick-fact-label">App</span>
+                            <span class="quick-fact-value">SeatMate</span>
+                        </div>
+                        <div class="quick-fact-row">
+                            <span class="quick-fact-label">Provider</span>
+                            <span class="quick-fact-value">devhook</span>
+                        </div>
+                        <div class="quick-fact-row">
+                            <span class="quick-fact-label">Primary use</span>
+                            <span class="quick-fact-value">Seat exchange &amp; PNR tools</span>
+                        </div>
+                        <div class="quick-fact-row">
+                            <span class="quick-fact-label">Support</span>
+                            <span class="quick-fact-value">
+                                <a class="contact-email" href="mailto:devhookdeveloper@gmail.com">
+                                    devhookdeveloper@gmail.com
+                                </a>
+                            </span>
+                        </div>
+                    </aside>
+                </div>
+
+                <section id="acceptance">
+                    <h2>1. Acceptance of Terms</h2>
+                    <p>
+                        By using SeatMate, you confirm that you have read, understood and
+                        agree to be bound by these Terms and all applicable laws. If you do
+                        not agree, you must discontinue use of the App immediately.
+                    </p>
+                </section>
+
+                <section id="eligibility">
+                    <h2>2. Eligibility</h2>
+                    <p>
+                        You may use SeatMate only if you are at least the age of majority
+                        in your jurisdiction or have the consent and supervision of a
+                        parent or legal guardian. By using the App, you represent and
+                        warrant that you meet these requirements and that you are legally
+                        capable of entering into a binding agreement.
+                    </p>
+                </section>
+
+                <section id="account">
+                    <h2>3. Account, authentication and security</h2>
+                    <ul class="highlight-list">
+                        <li>
+                            SeatMate uses phone number–based authentication (via Firebase
+                            Authentication). You agree to provide a valid phone number and
+                            to complete the verification process.
+                        </li>
+                        <li>
+                            You are responsible for maintaining the confidentiality of your
+                            account and for all activities that occur under your account.
+                        </li>
+                        <li>
+                            You must notify us promptly if you become aware of any
+                            unauthorized access or use of your account.
+                        </li>
+                        <li>
+                            We reserve the right to suspend or terminate your access to the
+                            App if we believe your account has been compromised or used in
+                            violation of these Terms.
+                        </li>
+                    </ul>
+                </section>
+
+                <section id="use-of-app">
+                    <h2>4. Use of the App</h2>
+                    <p>
+                        SeatMate provides tools to help you:
+                    </p>
+                    <ul>
+                        <li>Check PNR status and view journey details.</li>
+                        <li>Create and manage seat exchange offers within your coach.</li>
+                        <li>Send and receive seat exchange requests.</li>
+                        <li>Communicate with other passengers using in-app chat features.</li>
+                    </ul>
+                    <p>
+                        You agree to use the App only for lawful purposes and in accordance
+                        with these Terms. You are solely responsible for how you interact
+                        with other users and for any decisions you make based on information
+                        displayed in the App.
+                    </p>
+                </section>
+
+                <section id="seat-exchange">
+                    <h2>5. Seat exchange and responsibilities</h2>
+                    <p>
+                        SeatMate only facilitates discovery and coordination of potential
+                        seat exchanges between passengers. It does not guarantee that any
+                        seat exchange is permitted by railway authorities or that other
+                        passengers will honor any agreement.
+                    </p>
+                    <ul>
+                        <li>
+                            Any decision to exchange seats is made directly between you and
+                            other passengers and is at your own risk.
+                        </li>
+                        <li>
+                            You must comply with all applicable rules and regulations of
+                            Indian Railways or any other relevant operator.
+                        </li>
+                        <li>
+                            SeatMate and devhook are not responsible for disputes,
+                            disagreements, losses, delays, penalties, fines or any other
+                            consequences arising from seat exchanges.
+                        </li>
+                    </ul>
+                </section>
+
+                <section id="pnr">
+                    <h2>6. PNR, train information and third‑party data</h2>
+                    <p>
+                        SeatMate is not an official application of Indian Railways or any
+                        government entity. PNR status, train schedules and other journey
+                        details are obtained from third‑party APIs and data sources.
+                    </p>
+                    <ul>
+                        <li>
+                            We do not guarantee the accuracy, completeness or timeliness of
+                            any PNR or train-related information shown in the App.
+                        </li>
+                        <li>
+                            You should always verify critical travel information using
+                            official sources (such as IRCTC or railway enquiry counters).
+                        </li>
+                        <li>
+                            We are not liable for missed trains, wrong coach/berth
+                            information, delays or any loss resulting from reliance on data
+                            displayed in the App.
+                        </li>
+                    </ul>
+                </section>
+
+                <section id="user-conduct">
+                    <h2>7. User conduct and prohibited activities</h2>
+                    <p>
+                        You agree not to use the App for any unlawful, harmful or abusive
+                        purpose. In particular, you must not:
+                    </p>
+                    <ul class="highlight-list">
+                        <li>Harass, threaten, impersonate or abuse other users.</li>
+                        <li>
+                            Post or share content that is defamatory, obscene, hateful,
+                            discriminatory or otherwise objectionable.
+                        </li>
+                        <li>
+                            Attempt to hack, disrupt or interfere with the App, its servers
+                            or networks.
+                        </li>
+                        <li>
+                            Use automated scripts, bots or scraping tools to access or
+                            collect data from the App without our prior written consent.
+                        </li>
+                        <li>
+                            Reverse engineer, decompile or otherwise attempt to obtain the
+                            source code of the App, except as permitted by applicable law.
+                        </li>
+                        <li>
+                            Misuse the seat exchange or chat features for spam, advertising
+                            or any purpose unrelated to genuine travel coordination.
+                        </li>
+                    </ul>
+                    <p>
+                        We may, at our discretion, suspend or terminate your access to the
+                        App if we believe you have violated these rules.
+                    </p>
+                </section>
+
+                <section id="content">
+                    <h2>8. User content and license</h2>
+                    <p>
+                        Certain features of the App allow you to submit content such as
+                        offers, requests and chat messages (“User Content”). You remain
+                        responsible for your User Content and for ensuring that it complies
+                        with applicable laws and these Terms.
+                    </p>
+                    <p>
+                        By submitting User Content, you grant devhook a non‑exclusive,
+                        worldwide, royalty‑free license to use, host, store, reproduce,
+                        modify and display such content as necessary to operate and improve
+                        the App and provide services to you and other users.
+                    </p>
+                </section>
+
+                <section id="communications">
+                    <h2>9. In‑app communications and notifications</h2>
+                    <p>
+                        SeatMate may send you in‑app messages, push notifications or other
+                        communications about seat exchange requests, chat messages and
+                        important updates.
+                    </p>
+                    <ul>
+                        <li>
+                            You can control push notifications at any time through your
+                            device settings, although disabling them may impact your
+                            experience.
+                        </li>
+                        <li>
+                            You agree that we may send you service‑related communications
+                            that are necessary for the operation of the App.
+                        </li>
+                    </ul>
+                </section>
+
+                <section id="ip">
+                    <h2>10. Intellectual property</h2>
+                    <p>
+                        All intellectual property rights in and to the App (including but
+                        not limited to the design, interface, graphics, logos, trademarks,
+                        code and underlying technology) are owned by or licensed to
+                        devhook and are protected by applicable laws.
+                    </p>
+                    <p>
+                        You are granted a limited, non‑exclusive, non‑transferable,
+                        revocable license to use the App solely for your personal, non‑
+                        commercial use, in accordance with these Terms.
+                    </p>
+                </section>
+
+                <section id="disclaimers">
+                    <h2>11. Disclaimers</h2>
+                    <p>
+                        The App is provided on an “as is” and “as available” basis, without
+                        warranties of any kind, whether express or implied. To the fullest
+                        extent permitted by law, devhook disclaims all warranties,
+                        including but not limited to:
+                    </p>
+                    <ul>
+                        <li>Warranties of merchantability, fitness for a particular purpose and non‑infringement.</li>
+                        <li>Any warranties regarding the accuracy, reliability or availability of PNR, train or seat data.</li>
+                        <li>Any warranties that the App will be uninterrupted, error‑free or secure.</li>
+                    </ul>
+                    <p>
+                        SeatMate is not affiliated with Indian Railways or any government
+                        body. Use of the App does not guarantee reservation, allocation or
+                        confirmation of seats or berths.
+                    </p>
+                </section>
+
+                <section id="liability">
+                    <h2>12. Limitation of liability</h2>
+                    <p>
+                        To the maximum extent permitted by law, devhook and its officers,
+                        directors, employees and partners shall not be liable for any
+                        indirect, incidental, special, consequential or punitive damages, or
+                        any loss of profits, revenues, data, goodwill or other intangible
+                        losses arising out of or in connection with:
+                    </p>
+                    <ul>
+                        <li>Your access to or use of, or inability to access or use, the App.</li>
+                        <li>Any conduct or content of other users or third parties.</li>
+                        <li>Any errors, inaccuracies or delays in PNR or train-related information.</li>
+                        <li>Seat exchanges, missed trains, penalties, disputes or other consequences of your travel decisions.</li>
+                    </ul>
+                </section>
+
+                <section id="indemnity">
+                    <h2>13. Indemnification</h2>
+                    <p>
+                        You agree to indemnify, defend and hold harmless devhook and its
+                        affiliates, officers, directors and employees from and against any
+                        claims, liabilities, damages, losses and expenses (including
+                        reasonable legal fees) arising out of or in any way related to:
+                    </p>
+                    <ul>
+                        <li>Your use or misuse of the App.</li>
+                        <li>Your violation of these Terms.</li>
+                        <li>Your violation of any rights of another person or entity.</li>
+                    </ul>
+                </section>
+
+                <section id="termination">
+                    <h2>14. Suspension and termination</h2>
+                    <p>
+                        We may suspend or terminate your access to the App at any time,
+                        with or without notice, if we reasonably believe that you have
+                        violated these Terms, engaged in fraudulent or abusive activity, or
+                        caused harm to other users or the platform.
+                    </p>
+                    <p>
+                        Upon termination, your right to use the App will immediately cease.
+                        Certain provisions of these Terms that by their nature should
+                        survive termination (such as limitations of liability and
+                        indemnity) will continue to apply.
+                    </p>
+                </section>
+
+                <section id="changes">
+                    <h2>15. Changes to the App and to these Terms</h2>
+                    <p>
+                        We may update, modify or discontinue parts of the App at any time,
+                        temporarily or permanently, with or without notice. We may also
+                        update these Terms from time to time.
+                    </p>
+                    <p>
+                        When we make material changes to the Terms, we will update the
+                        “Last updated” date at the top of this page and may provide
+                        additional notice within the App. Your continued use of the App
+                        after such changes constitutes your acceptance of the updated
+                        Terms.
+                    </p>
+                </section>
+
+                <section id="law">
+                    <h2>16. Governing law and disputes</h2>
+                    <p>
+                        These Terms shall be governed by and construed in accordance with
+                        the laws of your applicable jurisdiction, without regard to its
+                        conflict of laws principles.
+                    </p>
+                    <p>
+                        Any dispute arising out of or relating to these Terms or your use
+                        of the App shall, where permitted by law, be resolved in the courts
+                        of the jurisdiction in which devhook is established, unless
+                        otherwise required by mandatory local law.
+                    </p>
+                </section>
+
+                <section id="general">
+                    <h2>17. General provisions</h2>
+                    <ul>
+                        <li>
+                            If any provision of these Terms is found to be invalid or
+                            unenforceable, the remaining provisions will continue in full
+                            force and effect.
+                        </li>
+                        <li>
+                            Our failure to enforce any right or provision of these Terms
+                            shall not be deemed a waiver of such right or provision.
+                        </li>
+                        <li>
+                            These Terms constitute the entire agreement between you and
+                            devhook regarding your use of SeatMate.
+                        </li>
+                    </ul>
+                    <div class="callout">
+                        <strong>Important:</strong> These Terms of Use are provided as a
+                        general template based on the described functionality of SeatMate.
+                        Your specific legal obligations may vary depending on your
+                        jurisdiction, app store policies and any commercial arrangements.
+                        You should review and adapt these Terms with a legal professional
+                        before publishing them.
+                    </div>
+                </section>
+
+                <section id="contact">
+                    <h2>18. Contact</h2>
+                    <p>
+                        If you have any questions about these Terms or about SeatMate,
+                        please contact us:
+                    </p>
+                    <ul class="highlight-list">
+                        <li>Email: <a href="mailto:devhookdeveloper@gmail.com">devhookdeveloper@gmail.com</a></li>
+                        <li>Subject: “SeatMate – Terms of Use”</li>
+                    </ul>
+                </section>
+
+                <footer class="footer">
+                    <span>&copy; <span id="year"></span> devhook. All rights reserved.</span>
+                    <span>
+                        <span>SeatMate</span>
+                        <span class="footer-dot"></span>
+                        <span>Seat exchange &amp; PNR companion for train travellers.</span>
+                    </span>
+                </footer>
+            </div>
+        </div>
+    </article>
+</div>
+
+<script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
