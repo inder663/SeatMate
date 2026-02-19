@@ -1,0 +1,684 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SeatMate – Privacy Policy</title>
+    <style>
+        :root {
+            --bg-gradient-start: #0f172a;
+            --bg-gradient-end: #020617;
+            --card-bg: #0b1220;
+            --accent: #3b82f6;
+            --accent-soft: rgba(59, 130, 246, 0.18);
+            --text-main: #f9fafb;
+            --text-muted: #9ca3af;
+            --border-subtle: rgba(148, 163, 184, 0.35);
+            --danger: #f97373;
+            --font-sans: system-ui, -apple-system, BlinkMacSystemFont, "SF Pro Text",
+                "Segoe UI", sans-serif;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: var(--font-sans);
+            color: var(--text-main);
+            background: radial-gradient(circle at top, #1e293b 0, #020617 55%);
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .page-shell {
+            min-height: 100vh;
+            display: flex;
+            align-items: stretch;
+            justify-content: center;
+            padding: 32px 16px;
+        }
+
+        @media (min-width: 768px) {
+            .page-shell {
+                padding: 48px 24px;
+            }
+        }
+
+        .policy-card {
+            width: 100%;
+            max-width: 960px;
+            margin: auto;
+            background: radial-gradient(circle at top left, #1e293b 0, #020617 50%);
+            border-radius: 24px;
+            border: 1px solid rgba(148, 163, 184, 0.4);
+            box-shadow:
+                0 30px 80px rgba(15, 23, 42, 0.85),
+                0 0 0 1px rgba(15, 23, 42, 0.7);
+            overflow: hidden;
+            position: relative;
+        }
+
+        .policy-card::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background:
+                radial-gradient(circle at 0% 0%, rgba(59, 130, 246, 0.16), transparent 55%),
+                radial-gradient(circle at 100% 0%, rgba(59, 130, 246, 0.06), transparent 55%);
+            pointer-events: none;
+        }
+
+        .card-inner {
+            position: relative;
+            z-index: 1;
+        }
+
+        .policy-header {
+            padding: 28px 22px 16px;
+            border-bottom: 1px solid rgba(148, 163, 184, 0.35);
+            backdrop-filter: blur(18px);
+        }
+
+        @media (min-width: 768px) {
+            .policy-header {
+                padding: 32px 32px 18px;
+            }
+        }
+
+        .policy-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 4px 10px;
+            border-radius: 999px;
+            background: rgba(15, 23, 42, 0.85);
+            border: 1px solid rgba(148, 163, 184, 0.4);
+            color: var(--text-muted);
+            font-size: 11px;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+        }
+
+        .policy-badge-dot {
+            width: 6px;
+            height: 6px;
+            border-radius: 999px;
+            background: var(--accent);
+            box-shadow: 0 0 0 4px rgba(59, 130, 246, 0.3);
+        }
+
+        .policy-title-row {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: flex-end;
+            justify-content: space-between;
+            gap: 12px;
+            margin-top: 18px;
+        }
+
+        .policy-title-row h1 {
+            margin: 0;
+            font-size: 1.9rem;
+            letter-spacing: -0.03em;
+        }
+
+        @media (min-width: 768px) {
+            .policy-title-row h1 {
+                font-size: 2.1rem;
+            }
+        }
+
+        .policy-subtitle {
+            margin: 4px 0 0;
+            color: var(--text-muted);
+            font-size: 0.92rem;
+            max-width: 420px;
+        }
+
+        .meta {
+            text-align: right;
+            font-size: 0.8rem;
+            color: var(--text-muted);
+        }
+
+        .meta span {
+            display: block;
+        }
+
+        .pill-highlight {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 4px 10px;
+            border-radius: 999px;
+            background: rgba(15, 23, 42, 0.75);
+            color: var(--accent);
+            font-size: 0.78rem;
+            border: 1px solid rgba(37, 99, 235, 0.36);
+        }
+
+        .policy-content {
+            padding: 16px 22px 24px;
+        }
+
+        @media (min-width: 768px) {
+            .policy-content {
+                padding: 20px 32px 32px;
+            }
+        }
+
+        .two-column {
+            display: grid;
+            grid-template-columns: minmax(0, 2.1fr) minmax(0, 1.1fr);
+            gap: 24px;
+            margin-bottom: 26px;
+        }
+
+        @media (max-width: 799px) {
+            .two-column {
+                grid-template-columns: minmax(0, 1fr);
+            }
+        }
+
+        .intro {
+            font-size: 0.93rem;
+            color: var(--text-muted);
+            line-height: 1.7;
+        }
+
+        .quick-facts {
+            border-radius: 18px;
+            padding: 14px 16px 14px;
+            background:
+                linear-gradient(135deg, rgba(15, 23, 42, 0.9), rgba(15, 23, 42, 0.98));
+            border: 1px solid rgba(148, 163, 184, 0.5);
+        }
+
+        .quick-facts-title {
+            font-size: 0.8rem;
+            color: var(--text-muted);
+            text-transform: uppercase;
+            letter-spacing: 0.12em;
+            margin-bottom: 10px;
+        }
+
+        .quick-fact-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            gap: 12px;
+            font-size: 0.82rem;
+            padding: 6px 0;
+            border-top: 1px dashed rgba(148, 163, 184, 0.35);
+        }
+
+        .quick-fact-row:first-of-type {
+            border-top: none;
+        }
+
+        .quick-fact-label {
+            color: var(--text-muted);
+        }
+
+        .quick-fact-value {
+            color: var(--text-main);
+            font-weight: 500;
+            text-align: right;
+        }
+
+        section {
+            margin-top: 24px;
+            padding-top: 12px;
+            border-top: 1px solid rgba(148, 163, 184, 0.35);
+        }
+
+        section:first-of-type {
+            margin-top: 0;
+            border-top: none;
+            padding-top: 0;
+        }
+
+        section h2 {
+            margin: 0 0 10px;
+            font-size: 1.05rem;
+            letter-spacing: -0.01em;
+        }
+
+        section p {
+            margin: 4px 0 10px;
+            font-size: 0.9rem;
+            color: var(--text-muted);
+            line-height: 1.7;
+        }
+
+        ul, ol {
+            margin: 4px 0 10px 1.1rem;
+            padding: 0;
+            font-size: 0.9rem;
+            color: var(--text-muted);
+            line-height: 1.7;
+        }
+
+        li + li {
+            margin-top: 2px;
+        }
+
+        .callout {
+            margin-top: 12px;
+            padding: 10px 12px;
+            border-radius: 12px;
+            background: rgba(15, 23, 42, 0.9);
+            border: 1px solid rgba(148, 163, 184, 0.5);
+            font-size: 0.82rem;
+            color: var(--text-muted);
+        }
+
+        .callout strong {
+            color: var(--text-main);
+        }
+
+        .tag-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin: 6px 0 4px;
+            padding: 0;
+            list-style: none;
+        }
+
+        .tag-pill {
+            padding: 4px 10px;
+            border-radius: 999px;
+            background: rgba(15, 23, 42, 0.95);
+            border: 1px solid rgba(148, 163, 184, 0.45);
+            font-size: 0.8rem;
+            color: var(--text-muted);
+        }
+
+        .highlight-list li::marker {
+            color: var(--accent);
+        }
+
+        a {
+            color: var(--accent);
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        .footer {
+            margin-top: 20px;
+            padding-top: 14px;
+            border-top: 1px solid rgba(148, 163, 184, 0.35);
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 0.78rem;
+            color: var(--text-muted);
+        }
+
+        .footer span {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .footer-dot {
+            width: 3px;
+            height: 3px;
+            border-radius: 999px;
+            background: rgba(148, 163, 184, 0.7);
+        }
+
+        .contact-email {
+            font-weight: 500;
+            color: var(--accent);
+        }
+
+        @media (max-width: 480px) {
+            .policy-title-row {
+                align-items: flex-start;
+            }
+            .meta {
+                text-align: left;
+            }
+            .footer {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="page-shell">
+    <article class="policy-card">
+        <div class="card-inner">
+            <header class="policy-header">
+                <div class="policy-badge">
+                    <span class="policy-badge-dot"></span>
+                    <span>Privacy Policy</span>
+                </div>
+
+                <div class="policy-title-row">
+                    <div>
+                        <h1>SeatMate Privacy Policy</h1>
+                        <p class="policy-subtitle">
+                            How we collect, use, store and protect your data while you manage
+                            seat exchanges and PNR details in Indian Rail journeys.
+                        </p>
+                    </div>
+                    <div class="meta">
+                        <span>Last updated: <strong>17 February 2026</strong></span>
+                        <span class="pill-highlight">
+                            Built by devhook • Support: devhookdeveloper@gmail.com
+                        </span>
+                    </div>
+                </div>
+            </header>
+
+            <div class="policy-content">
+                <div class="two-column">
+                    <section class="intro">
+                        <p>
+                            This Privacy Policy describes how <strong>SeatMate</strong>
+                            (referred to as “SeatMate”, “we”, “our”, or “us”) collects,
+                            uses and protects personal information when you use our mobile
+                            application and related services (collectively, the “App”).
+                        </p>
+                        <p>
+                            By using the App, you agree to the practices described in this
+                            Privacy Policy. If you do not agree with this Policy, please do
+                            not use the App.
+                        </p>
+                    </section>
+
+                    <aside class="quick-facts">
+                        <div class="quick-facts-title">At a glance</div>
+                        <div class="quick-fact-row">
+                            <span class="quick-fact-label">Controller</span>
+                            <span class="quick-fact-value">devhook</span>
+                        </div>
+                        <div class="quick-fact-row">
+                            <span class="quick-fact-label">Primary purpose</span>
+                            <span class="quick-fact-value">Seat exchange &amp; PNR tools</span>
+                        </div>
+                        <div class="quick-fact-row">
+                            <span class="quick-fact-label">Contact</span>
+                            <span class="quick-fact-value">
+                                <a class="contact-email" href="mailto:devhookdeveloper@gmail.com">
+                                    devhookdeveloper@gmail.com
+                                </a>
+                            </span>
+                        </div>
+                        <div class="quick-fact-row">
+                            <span class="quick-fact-label">Core data</span>
+                            <span class="quick-fact-value">Phone number, PNR, journey &amp; seat details</span>
+                        </div>
+                    </aside>
+                </div>
+
+                <section id="information-we-collect">
+                    <h2>1. Information we collect</h2>
+                    <p>
+                        We collect the following categories of information when you use SeatMate:
+                    </p>
+                    <ul class="highlight-list">
+                        <li>
+                            <strong>Account &amp; authentication data</strong><br />
+                            When you sign in using phone number authentication (via Firebase
+                            Authentication), we collect:
+                            <ul>
+                                <li>Your mobile phone number</li>
+                                <li>Verification codes you enter to complete sign-in</li>
+                                <li>Device identifiers used by Firebase to prevent abuse and support verification</li>
+                            </ul>
+                        </li>
+                        <li>
+                            <strong>Journey &amp; PNR information</strong><br />
+                            To provide PNR status and journey-related features, you may
+                            provide:
+                            <ul>
+                                <li>PNR numbers you enter into the App</li>
+                                <li>Derived data such as train number, train name, class, quota, journey dates, boarding and destination stations</li>
+                                <li>Passenger status details (e.g., coach, berth, booking and current status) fetched from PNR APIs</li>
+                            </ul>
+                        </li>
+                        <li>
+                            <strong>Seat exchange information</strong><br />
+                            To enable seat exchange and coordination with other passengers,
+                            we may process:
+                            <ul>
+                                <li>Seats you offer for exchange (train, coach, berth, preferred berth type)</li>
+                                <li>Exchange requests you send or receive</li>
+                                <li>Chat messages and related metadata (timestamps, request IDs) used for coordinating exchanges</li>
+                            </ul>
+                        </li>
+                        <li>
+                            <strong>Device &amp; technical data</strong><br />
+                            When you use the App, certain technical information may be
+                            collected automatically, such as:
+                            <ul>
+                                <li>Device model, OS version and basic device settings</li>
+                                <li>App version</li>
+                                <li>Crash logs and performance data</li>
+                            </ul>
+                        </li>
+                        <li>
+                            <strong>Push notification tokens</strong><br />
+                            If you enable push notifications, we collect a device-specific
+                            push token via Firebase Cloud Messaging (FCM) to send you alerts
+                            about seat exchanges, requests and other updates.
+                        </li>
+                        <li>
+                            <strong>Local storage data</strong><br />
+                            Some data (such as your recent PNR searches and journey
+                            history) is stored locally on your device using Apple’s storage
+                            technologies (e.g., AppStorage, SwiftData).
+                        </li>
+                    </ul>
+                    <div class="callout">
+                        <strong>Note:</strong> SeatMate is not an official app of Indian Railways.
+                        PNR and train-related data is sourced through third-party APIs and is
+                        provided for informational purposes only.
+                    </div>
+                </section>
+
+                <section id="how-we-use-information">
+                    <h2>2. How we use your information</h2>
+                    <p>We use the information we collect for the following purposes:</p>
+                    <ul class="highlight-list">
+                        <li>To create and maintain your account, and authenticate you using your phone number.</li>
+                        <li>To fetch, display and update PNR status, journey details and passenger information.</li>
+                        <li>To allow you to create, manage and respond to seat exchange offers and requests.</li>
+                        <li>To provide in-app chat for coordinating seat exchanges with other passengers.</li>
+                        <li>To show and maintain your recent journeys and PNR search history for convenience.</li>
+                        <li>To improve reliability, security and performance of the App (e.g., debugging, crash analysis).</li>
+                        <li>To send you notifications about important changes, seat exchange events, or account-related alerts.</li>
+                        <li>To comply with legal obligations and enforce our terms of use.</li>
+                    </ul>
+                </section>
+
+                <section id="legal-basis">
+                    <h2>3. Legal basis for processing</h2>
+                    <p>
+                        Depending on your location, we may rely on different legal bases to
+                        process your personal data, including:
+                    </p>
+                    <ul>
+                        <li><strong>Performance of a contract:</strong> To provide the App features you request, such as PNR lookup and seat exchange.</li>
+                        <li><strong>Legitimate interests:</strong> To maintain and improve the App, keep our services secure and prevent misuse.</li>
+                        <li><strong>Consent:</strong> For optional features such as push notifications, where you can enable or disable them in your device settings.</li>
+                    </ul>
+                </section>
+
+                <section id="third-parties">
+                    <h2>4. Third‑party services &amp; data sharing</h2>
+                    <p>
+                        We do not sell your personal data. We may share your information with
+                        carefully selected third parties only as necessary to operate the App:
+                    </p>
+                    <ul>
+                        <li>
+                            <strong>Firebase (Google LLC)</strong><br />
+                            We use Firebase services for:
+                            <ul>
+                                <li><strong>Firebase Authentication</strong> – phone number sign-in and verification.</li>
+                                <li><strong>Cloud Firestore / Realtime database</strong> – storing offers, requests, chat messages and related metadata.</li>
+                                <li><strong>Firebase Cloud Messaging (FCM)</strong> – sending push notifications.</li>
+                            </ul>
+                            These services may process device identifiers, IP addresses and
+                            usage information in accordance with Google’s privacy policy.
+                        </li>
+                        <li>
+                            <strong>PNR / train status API providers</strong><br />
+                            When you check a PNR, we call third‑party APIs to obtain PNR and
+                            journey details. Your PNR number and, where required, basic request
+                            metadata may be shared with these providers solely to retrieve the
+                            requested information.
+                        </li>
+                        <li>
+                            <strong>Service providers</strong><br />
+                            We may engage trusted service providers (e.g., hosting, monitoring
+                            or analytics partners) who process data on our behalf and are bound
+                            by appropriate confidentiality and data protection obligations.
+                        </li>
+                    </ul>
+                    <p>
+                        We may also disclose information if required by law, legal process,
+                        or to protect our rights, users, or the public.
+                    </p>
+                </section>
+
+                <section id="data-retention">
+                    <h2>5. Data retention</h2>
+                    <p>
+                        We retain your information only for as long as necessary to fulfill
+                        the purposes outlined in this Policy, unless a longer retention
+                        period is required or permitted by law. Generally:
+                    </p>
+                    <ul>
+                        <li>Account and authentication data is kept while your account is active.</li>
+                        <li>Seat exchange offers, requests and chats are kept while they are relevant to your journeys, and may be archived or deleted afterwards.</li>
+                        <li>Local PNR history and journey history stored on your device can be cleared by you in the App (where such feature is available) or by uninstalling the App.</li>
+                    </ul>
+                </section>
+
+                <section id="security">
+                    <h2>6. Data security</h2>
+                    <p>
+                        We take reasonable technical and organizational measures to protect
+                        your information from unauthorized access, loss, misuse or
+                        alteration. These measures may include:
+                    </p>
+                    <ul>
+                        <li>Using trusted infrastructure providers such as Firebase and Apple’s secure storage mechanisms.</li>
+                        <li>Limiting access to personal data to authorized personnel and systems only.</li>
+                        <li>Encrypting data in transit where supported (e.g., HTTPS requests).</li>
+                    </ul>
+                    <p>
+                        However, no method of transmission or storage is completely secure.
+                        We cannot guarantee absolute security of your data.
+                    </p>
+                </section>
+
+                <section id="your-rights">
+                    <h2>7. Your rights &amp; choices</h2>
+                    <p>
+                        Depending on your jurisdiction, you may have some or all of the
+                        following rights with respect to your personal data:
+                    </p>
+                    <ul>
+                        <li>Right to access the personal data we hold about you.</li>
+                        <li>Right to request correction of inaccurate or incomplete data.</li>
+                        <li>Right to request deletion of your data, subject to legal obligations.</li>
+                        <li>Right to object to or restrict certain types of processing.</li>
+                        <li>Right to withdraw consent where processing is based on consent (e.g., push notifications).</li>
+                    </ul>
+                    <p>
+                        To exercise any of these rights, please contact us at
+                        <a href="mailto:devhookdeveloper@gmail.com">devhookdeveloper@gmail.com</a>.
+                        We may need to verify your identity before fulfilling your request.
+                    </p>
+                </section>
+
+                <section id="children">
+                    <h2>8. Children’s privacy</h2>
+                    <p>
+                        SeatMate is not directed to children under the age of 13 (or the
+                        minimum age in your jurisdiction). We do not knowingly collect
+                        personal information from children. If you believe that a child has
+                        provided us with personal data without appropriate consent, please
+                        contact us and we will take steps to delete such information.
+                    </p>
+                </section>
+
+                <section id="international">
+                    <h2>9. International data transfers</h2>
+                    <p>
+                        Our service providers (such as Firebase) may process data in
+                        countries other than your country of residence. Where required by
+                        applicable law, we will ensure that appropriate safeguards are in
+                        place for international transfers, such as standard contractual
+                        clauses or equivalent mechanisms.
+                    </p>
+                </section>
+
+                <section id="changes">
+                    <h2>10. Changes to this Privacy Policy</h2>
+                    <p>
+                        We may update this Privacy Policy from time to time to reflect
+                        changes in our practices, technologies, legal requirements or other
+                        factors. When we make material changes, we will update the “Last
+                        updated” date at the top of this Policy and may notify you within
+                        the App or by other reasonable means.
+                    </p>
+                    <p>
+                        Your continued use of the App after any changes to this Privacy
+                        Policy constitutes acceptance of the updated Policy.
+                    </p>
+                </section>
+
+                <section id="contact">
+                    <h2>11. Contact us</h2>
+                    <p>
+                        If you have any questions, concerns or requests regarding this
+                        Privacy Policy or our data practices, please contact us:
+                    </p>
+                    <ul class="highlight-list">
+                        <li>Email: <a href="mailto:devhookdeveloper@gmail.com">devhookdeveloper@gmail.com</a></li>
+                        <li>Subject: “SeatMate – Privacy Inquiry”</li>
+                    </ul>
+                    <div class="callout">
+                        <strong>Important:</strong> This Privacy Policy is provided as a
+                        general template based on the described functionality of SeatMate.
+                        Your specific legal obligations may vary depending on your
+                        jurisdiction and distribution channels (e.g., Google Play, App
+                        Store). You should review this Policy with a legal professional
+                        before publishing it.
+                    </div>
+                </section>
+
+                <footer class="footer">
+                    <span>&copy; <span id="year"></span> devhook. All rights reserved.</span>
+                    <span>
+                        <span>SeatMate</span>
+                        <span class="footer-dot"></span>
+                        <span>Privacy‑first seat exchange &amp; PNR companion.</span>
+                    </span>
+                </footer>
+            </div>
+        </div>
+    </article>
+</div>
+
+<script>
+    // Auto-update year in footer
+    document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
